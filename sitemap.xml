@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  휴케마 천안 체험센터 공식 홈페이지 사이트맵
+  ※ 배포 후 https://cheonanhukema.github.io/hukema 을 실제 도메인으로 일괄 교체하세요.
+  ※ 향후 확장: 지역별 체험 안내 페이지가 추가되면 아래 '[확장 예시]' 형식으로 <url>을 추가합니다.
+     예) /cheonan-dongnam.html (천안시 동남구 방문체험 안내)
+         /cheonan-seobuk.html  (천안시 서북구 방문체험 안내)
+         /asan.html            (아산시 방문체험 안내)
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cheonanhukema.github.io/hukema/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cheonanhukema.github.io/hukema/"/>
+  </url>
+  <!--
+  [확장 예시 — 지역별 페이지 추가 시]
+  <url>
+    <loc>https://cheonanhukema.github.io/hukema/cheonan-dongnam.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  -->
+</urlset>
